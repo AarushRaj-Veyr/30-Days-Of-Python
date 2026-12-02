@@ -352,6 +352,35 @@ for key in person:
             print(skill)
 ```
 
+#### Example: Generating all possible sentences
+
+Nested loops can generate every combination of subjects, verbs, and objects.
+
+```python
+subjects = ["I", "You"]
+verbs = ["Play", "Love"]
+objects = ["Hockey", "Football"]
+
+for i in range(len(subjects)):
+    for j in range(len(verbs)):
+        for k in range(len(objects)):
+            sentence = "%s %s %s." % (subjects[i], verbs[j], objects[k])
+            print(sentence)
+```
+
+**Output:**
+
+```text
+I Play Hockey.
+I Play Football.
+I Love Hockey.
+I Love Football.
+You Play Hockey.
+You Play Football.
+You Love Hockey.
+You Love Football.
+```
+
 ### For Else
 
 If we want to execute some message when the loop ends, we use else.
